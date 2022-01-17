@@ -26,6 +26,7 @@ Now you need to replace the files you deleted from the instance folder before yo
 
 Then back in the instance folder, go into the automation folder, and run `InstanceSyncSetup.bat` (the .bat file on windows at least, linux/mac might use .sh?)
 ![](https://i.imgur.com/0zLVnXl.png)
+
 It should look like this:
 ![](https://i.imgur.com/oAAmVbL.png)
 
