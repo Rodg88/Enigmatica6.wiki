@@ -35,4 +35,8 @@ You should now be good to go! Launch the instance:
 Now to update, all you need to do is press 'fetch origin' and if there's an update, press it again to 'pull origin'. Doing this form now in will auto-run InstanceSyncSetup too, so you shouldn't need to worry about mod updates ether.
 ![](https://i.imgur.com/eJW69Am.png)
 
+I also highly recommend using Niller's JVM arguments (pinned in the Enigmatica discord server in #performance), you can set them in the Settings tab of Edit Instance window in MultiMC:
+![](https://i.imgur.com/pD5f5Cj.png)
+You will also probably want about 6GB of ram assigned.
+
 On the left in Github Desktop is the changes on your machine from default dev branch, once you run `/mode expert` in game, some more files will show up here, but that's normal.
