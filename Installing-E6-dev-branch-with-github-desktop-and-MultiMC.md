@@ -24,7 +24,7 @@ Your minecraft instance folder should look something like this now, with the .gi
 Now you need to replace the files you deleted from the instance folder before you installed the github files, in the 'edit instance' window in MultiMC, in the version tab you can press 'download all' and/or reload (i pressed both to be sure):
 ![](https://i.imgur.com/061fxSj.png)
 
-Then back in the instance folder, go into the automation folder, and run `InstanceSyncSetup.bat` (the .bat file on windows at least, linux/mac might use .sh?)
+Then back in the instance folder, go into the automation folder, and (on windows) run `InstanceSyncSetup.bat` (linux/mac use the .sh version)
 ![](https://i.imgur.com/0zLVnXl.png)
 
 It should look like this:
