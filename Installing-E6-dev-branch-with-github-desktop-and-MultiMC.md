@@ -10,7 +10,7 @@ Give it a test launch:
 Then open the minecraft folder, and take note of the file path:
 ![](https://i.imgur.com/yRlrc64.png)
 
-Then delete everything in there so it's empty.
+Then delete everything in there so it's empty. Github won't clone the instance into a folder that already has files in it.
 
 Now go to Github Desktop, and in the File menu choose 'Clone Repository'. Then pick the URL tab and put in the Enigmatica 6 repo URL in there, and fill in the local path to be exactly the path to the minecraft folder you emptied previously (delete the last "Enigmatica 6" from the path:
 ![](https://i.imgur.com/eYIFsQT.png)
