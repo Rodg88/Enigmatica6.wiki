@@ -43,6 +43,6 @@ After setup is done, it will show you what forge version the pack was actually b
 
 You can now update the pack to the the latest dev version by running `Run UpdateInstall.bat` again.
 
-I also highly recommend using Niller's JVM arguments (pinned in the Enigmatica discord server in #performance), you can set them in the Settings tab of Edit Instance window in MultiMC: 
+I also highly recommend using Niller's JVM arguments (pinned in the Enigmatica discord server in #performance), and setting 6-7Gigs of RAM, you can set them in the Settings tab of Edit Instance window in MultiMC: 
 
 ![](https://i.imgur.com/pD5f5Cj.png)
