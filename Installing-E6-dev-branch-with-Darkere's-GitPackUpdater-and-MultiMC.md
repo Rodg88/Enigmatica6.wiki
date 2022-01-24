@@ -1,4 +1,4 @@
-To install the dev branch of E6 and allow for quick and easy updates, first use your modpack manager of choice. I recommend MultiMC, and will reference it in the guide, but curseforge/GD etc should work the same. And if you don't have it, you'll also need to install git: https://git-scm.com/downloads
+To update an existing instance, just download GitPackUpdater https://github.com/Darkere/GitPackUpdater/releases/ and see the section below on using it. To install the dev branch of E6 in a new instance, and allow for quick and easy updates, first use your modpack manager of choice. I recommend MultiMC, and will reference it in the guide, but curseforge/GD etc should work the same. And if you don't have it, you'll also need to install git: https://git-scm.com/downloads
 
 First in MultiMC, create a new instance, with MC 1.16.5 and latest forge.
 
